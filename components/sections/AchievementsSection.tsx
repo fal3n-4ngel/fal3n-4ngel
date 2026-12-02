@@ -43,6 +43,41 @@ function notifyLayoutResize() {
   }, 50);
 }
 
+interface ExperienceGroup {
+  company: string;
+  companyUrl?: string;
+  roles: Array<{ title: string; period: string }>;
+}
+
+function groupExperiencesByCompany(items: ExperienceItem[]): ExperienceGroup[] {
+  const groups: ExperienceGroup[] = [];
+  const groupByCompany = new Map<string, ExperienceGroup>();
+
+  for (const item of items) {
+    const normalizedCompany = item.company.trim().toLowerCase();
+    const existingGroup = normalizedCompany ? groupByCompany.get(normalizedCompany) : undefined;
+
+    if (existingGroup) {
+      existingGroup.roles.push({ title: item.title, period: item.period });
+      if (!existingGroup.companyUrl && item.companyUrl) {
+        existingGroup.companyUrl = item.companyUrl;
+      }
+    } else {
+      const newGroup: ExperienceGroup = {
+        company: item.company.trim() || item.company,
+        companyUrl: item.companyUrl,
+        roles: [{ title: item.title, period: item.period }],
+      };
+      if (normalizedCompany) {
+        groupByCompany.set(normalizedCompany, newGroup);
+      }
+      groups.push(newGroup);
+    }
+  }
+
+  return groups;
+}
+
 export const AchievementsSection: React.FC<{
   initialExperiences?: ExperienceItem[];
   initialAwards?: AwardItemData[];
@@ -79,24 +114,19 @@ export const AchievementsSection: React.FC<{
     target: sectionRef,
     offset: ["end end", "end start"],
   });
-  const exitScale = useTransform(exitProgress, [0, 1], [1, 0.95]);
   const exitOpacity = useTransform(exitProgress, [0, 0.85], [1, 0.4]);
-  const exitY = useTransform(exitProgress, [0, 1], ["0%", "-4%"]);
 
   return (
     <section
       ref={sectionRef}
       id="achievements"
-      className="relative z-10 w-full min-h-screen border-t border-white/10 bg-black px-6 sm:px-12 md:px-20 lg:px-28 xl:px-36 pt-16 sm:pt-20 md:pt-24 pb-6 sm:pb-8 md:pb-10 flex flex-col justify-center overflow-hidden"
+      className="relative z-10 w-full min-h-screen border-t border-white/10 bg-black px-6 sm:px-12 md:px-20 lg:px-28 xl:px-36 pt-16 sm:pt-20 md:pt-24 pb-6 sm:pb-8 md:pb-10 overflow-x-clip"
     >
       <motion.div
         style={{
-          scale: shouldReduceMotion ? 1 : exitScale,
           opacity: shouldReduceMotion ? 1 : exitOpacity,
-          y: shouldReduceMotion ? 0 : exitY,
-          willChange: "transform",
         }}
-        className="w-full origin-center"
+        className="w-full"
       >
         <div className="flex w-full flex-col gap-12 lg:flex-row lg:items-start lg:gap-24">
           <motion.div
@@ -104,7 +134,7 @@ export const AchievementsSection: React.FC<{
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: false, amount: 0.2 }}
             transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-            className="flex flex-col lg:w-1/2 lg:sticky lg:top-24"
+            className="flex flex-col lg:w-1/2 lg:sticky lg:top-24 shrink-0"
           >
             <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-zinc-500 mb-2 sm:mb-3">
               <span>[ 01 // OVERVIEW ]</span>
@@ -144,67 +174,90 @@ export const AchievementsSection: React.FC<{
               Experience
             </motion.h3>
             <div className="flex flex-col divide-y divide-white/5 border-t border-white/10">
-              {experiences.map((exp, idx) => (
-                <motion.div
-                  key={`${exp.title}-${exp.company || idx}`}
-                  initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, y: 14 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: false, amount: 0.1 }}
-                  transition={{
-                    duration: 0.5,
-                    delay: idx * 0.04,
-                    ease: [0.16, 1, 0.3, 1],
-                  }}
-                  className="interactable group flex flex-col gap-0.5 py-4 transition-colors hover:bg-white/[0.03] cursor-default"
-                >
-                  <span className="text-sm sm:text-[15px] font-normal text-zinc-100 group-hover:text-white transition-colors duration-200">
-                    {exp.title}
-                  </span>
-                  <span className="font-mono text-xs sm:text-[13px] text-zinc-400">
-                    {exp.companyUrl ? (
-                      <a
-                        href={exp.companyUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="interactable hover:text-white transition-colors underline-offset-4 hover:underline"
+              {(() => {
+                const experienceGroups = groupExperiencesByCompany(experiences);
+                return (
+                  <>
+                    {experienceGroups.map((group, idx) => (
+                      <motion.div
+                        key={`${group.company}-${idx}`}
+                        initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, y: 14 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: false, amount: 0.1 }}
+                        transition={{
+                          duration: 0.5,
+                          delay: idx * 0.04,
+                          ease: [0.16, 1, 0.3, 1],
+                        }}
+                        className="interactable group flex flex-col gap-0.5 py-4 transition-colors hover:bg-white/[0.03] cursor-default"
                       >
-                        {exp.company}
-                      </a>
-                    ) : (
-                      exp.company
-                    )}
-                    {" · "}
-                    {exp.period}
-                  </span>
-                </motion.div>
-              ))}
+                        <div className="flex flex-col gap-1.5">
+                          <span className="text-sm sm:text-[15px] font-normal text-zinc-100 group-hover:text-white transition-colors duration-200">
+                            {group.companyUrl ? (
+                              <a
+                                href={group.companyUrl}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="interactable hover:text-white transition-colors underline-offset-4 hover:underline"
+                              >
+                                {group.company}
+                              </a>
+                            ) : (
+                              group.company
+                            )}
+                          </span>
+                          <div className="flex flex-col gap-2.5 sm:gap-1">
+                            {group.roles.map((role, roleIdx) => (
+                              <div
+                                key={`${role.title}-${role.period}-${roleIdx}`}
+                                className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-0.5 sm:gap-4"
+                              >
+                                <span className="text-[13px] font-normal text-zinc-300 group-hover:text-zinc-100 transition-colors duration-200">
+                                  {role.title}
+                                </span>
+                                <span className="font-mono text-xs sm:text-[13px] text-zinc-400 shrink-0">
+                                  {role.period}
+                                </span>
+                              </div>
+                            ))}
+                          </div>
+                        </div>
+                      </motion.div>
+                    ))}
 
-              <motion.div
-                initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, y: 14 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: false, amount: 0.1 }}
-                transition={{
-                  duration: 0.5,
-                  delay: experiences.length * 0.04,
-                  ease: [0.16, 1, 0.3, 1],
-                }}
-                className="interactable group flex flex-col gap-0.5 py-4 transition-colors hover:bg-white/[0.03] cursor-default"
-              >
-                <span className="text-sm sm:text-[15px] font-normal text-zinc-100 group-hover:text-white transition-colors duration-200">
-                  Bachelor of Technology (CSE)
-                </span>
-                <span className="font-mono text-xs sm:text-[13px] text-zinc-400">
-                  <a
-                    href="https://ktu.edu.in/?ref=adithyakrishnan.com"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="interactable hover:text-white transition-colors underline-offset-4 hover:underline"
-                  >
-                    APJ Abdul Kalam Technological University
-                  </a>
-                  {" · "}2021 - 2025
-                </span>
-              </motion.div>
+                    <motion.div
+                      initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, y: 14 }}
+                      whileInView={{ opacity: 1, y: 0 }}
+                      viewport={{ once: false, amount: 0.1 }}
+                      transition={{
+                        duration: 0.5,
+                        delay: experienceGroups.length * 0.04,
+                        ease: [0.16, 1, 0.3, 1],
+                      }}
+                      className="interactable group flex flex-col gap-0.5 py-4 transition-colors hover:bg-white/[0.03] cursor-default"
+                    >
+                      <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-0.5 sm:gap-4">
+                        <span className="text-sm sm:text-[15px] font-normal text-zinc-100 group-hover:text-white transition-colors duration-200">
+                          Bachelor of Technology (CSE)
+                        </span>
+                        <span className="font-mono text-xs sm:text-[13px] text-zinc-400 shrink-0">
+                          2021 - 2025
+                        </span>
+                      </div>
+                      <span className="font-mono text-xs sm:text-[13px] text-zinc-400">
+                        <a
+                          href="https://ktu.edu.in/?ref=adithyakrishnan.com"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="interactable hover:text-white transition-colors underline-offset-4 hover:underline"
+                        >
+                          APJ Abdul Kalam Technological University
+                        </a>
+                      </span>
+                    </motion.div>
+                  </>
+                );
+              })()}
             </div>
           </div>
 

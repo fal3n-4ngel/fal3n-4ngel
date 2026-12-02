@@ -6,11 +6,9 @@ import { NextResponse } from "next/server";
 export const revalidate = 3600;
 
 const SKILLS_DATA = {
-  frameworks: "Next.js, React, Node.js, Express, Three.js",
-  languages: "TypeScript, JavaScript, Python, C/C++, HTML/CSS, SQL",
-  databases: "PostgreSQL, MongoDB, Redis, Firebase Firestore",
-  styling: "Tailwind CSS, Framer Motion, GSAP, Radix UI",
-  mobile: "React Native, Flutter",
+  frontend: "React, Next.js, TypeScript, JavaScript, Tailwind CSS, Three.js, Framer Motion, HTML5/CSS3",
+  backend: "Java Spring Boot, Python, Node.js, .NET, PostgreSQL, MongoDB, Redis, REST APIs, Microservices",
+  mobileAndCloud: "Flutter, Kotlin, Firebase, Docker, Git, Google Cloud Platform, Linux, CI/CD",
 };
 
 export async function GET() {
@@ -39,11 +37,9 @@ ${experiences
   .join("\n")}
 
 ## Technical Skills
-- **Frameworks & Libraries:** ${SKILLS_DATA.frameworks}
-- **Languages:** ${SKILLS_DATA.languages}
-- **Databases & Storage:** ${SKILLS_DATA.databases}
-- **Styling & UI:** ${SKILLS_DATA.styling}
-- **Mobile Development:** ${SKILLS_DATA.mobile}
+- **Frontend:** ${SKILLS_DATA.frontend}
+- **Backend:** ${SKILLS_DATA.backend}
+- **Mobile & Cloud:** ${SKILLS_DATA.mobileAndCloud}
 
 ## Key Projects
 ${projectsList
