@@ -1,80 +1,116 @@
 <svg width="760" height="300" viewBox="0 0 760 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub stats for Adithya Krishnan">
   <defs>
-    <pattern id="waveStrip" width="34" height="17" patternUnits="userSpaceOnUse">
-    <path d="M0,17 A17,17 0 0 1 34,17" fill="none" stroke="#5C7C97" stroke-width="1.2" />
-    <path d="M-8.5,17 A8.5,8.5 0 0 1 8.5,17" fill="none" stroke="#5C7C97" stroke-width="1" />
-    <path d="M8.5,17 A8.5,8.5 0 0 1 25.5,17" fill="none" stroke="#5C7C97" stroke-width="1" />
+    <pattern id="waveStrip" width="30.599999999999998" height="15.299999999999999" patternUnits="userSpaceOnUse">
+    <path d="M0,15.299999999999999 A15.299999999999999,15.299999999999999 0 0 1 30.599999999999998,15.299999999999999" fill="none" stroke="#5C7C97" stroke-width="1.15" stroke-opacity="0.85" />
+    <path d="M-7.6499999999999995,15.299999999999999 A7.6499999999999995,7.6499999999999995 0 0 1 7.6499999999999995,15.299999999999999" fill="none" stroke="#5C7C97" stroke-width="0.95" stroke-opacity="0.7" />
+    <path d="M7.6499999999999995,15.299999999999999 A7.6499999999999995,7.6499999999999995 0 0 1 22.95,15.299999999999999" fill="none" stroke="#5C7C97" stroke-width="0.95" stroke-opacity="0.7" />
+    <path d="M22.95,15.299999999999999 A7.6499999999999995,7.6499999999999995 0 0 1 38.25,15.299999999999999" fill="none" stroke="#5C7C97" stroke-width="0.95" stroke-opacity="0.7" />
   </pattern>
+    <clipPath id="vignetteClip">
+      <rect x="22" y="22" width="144" height="256" rx="4" />
+    </clipPath>
   </defs>
 
-  <rect x="0" y="0" width="760" height="300" fill="#F1EBE0" />
-  <rect x="1" y="1" width="758" height="298" fill="none" stroke="#3B332C" stroke-opacity="0.16" stroke-width="1" />
-  <line x1="150" y1="24" x2="150" y2="276" stroke="#3B332C" stroke-opacity="0.14" stroke-width="1" />
-
-  <!-- left illustration column -->
-  <circle cx="118" cy="60" r="4.32" fill="#D68F87" opacity="0.9" /><circle cx="113.85410196624969" cy="65.70633909777092" r="4.32" fill="#D68F87" opacity="0.9" /><circle cx="107.14589803375031" cy="63.52671151375484" r="4.32" fill="#D68F87" opacity="0.9" /><circle cx="107.14589803375031" cy="56.47328848624516" r="4.32" fill="#D68F87" opacity="0.9" /><circle cx="113.85410196624969" cy="54.29366090222908" r="4.32" fill="#D68F87" opacity="0.9" /><circle cx="112" cy="60" r="1.92" fill="#3B332C" />
-  
-    <line x1="48" y1="104" x2="48" y2="144" stroke="#8B9A81" stroke-width="2.2" stroke-linecap="round" />
-    
-    <line x1="48" y1="108" x2="39" y2="101" stroke="#8B9A81" stroke-width="2.2" stroke-linecap="round" />
-    <line x1="48" y1="108" x2="57" y2="101" stroke="#8B9A81" stroke-width="2.2" stroke-linecap="round" />
-  
-    
-    <line x1="48" y1="120" x2="35" y2="113" stroke="#8B9A81" stroke-width="2.2" stroke-linecap="round" />
-    <line x1="48" y1="120" x2="61" y2="113" stroke="#8B9A81" stroke-width="2.2" stroke-linecap="round" />
-  
-    
-    <line x1="48" y1="132" x2="32" y2="125" stroke="#8B9A81" stroke-width="2.2" stroke-linecap="round" />
-    <line x1="48" y1="132" x2="64" y2="125" stroke="#8B9A81" stroke-width="2.2" stroke-linecap="round" />
-  
-  
-  
-    <path d="M 44,244 L 90,176 L 136,244 Z" fill="#3B332C" />
-    <path d="M 76,202 L 83,194 L 88,200 L 92,193 L 97,199 L 104,191 L 110,202 Z" fill="#F1EBE0" />
-    <ellipse cx="80" cy="214" rx="22" ry="6" fill="#F1EBE0" opacity="0.85" />
-    <ellipse cx="108" cy="219" rx="26" ry="6.5" fill="#F1EBE0" opacity="0.85" />
-  
-  <rect x="26" y="246" width="112" height="16" fill="url(#waveStrip)" />
-
-  <!-- right content -->
-  <text x="176" y="44" font-family='"Helvetica Neue", Helvetica, Arial, "Segoe UI", sans-serif' font-size="18" font-weight="700" letter-spacing="0.5" fill="#3B332C">GitHub Stats</text>
-
-  <line x1="176" y1="60" x2="730" y2="60" stroke="#3B332C" stroke-opacity="0.16" stroke-width="1" />
+  <rect x="0" y="0" width="760" height="300" rx="10" fill="#F1EBE0" />
+  <rect x="1" y="1" width="758" height="298" rx="9.5" fill="none" stroke="#3B332C" stroke-opacity="0.18" stroke-width="1" />
+  <rect x="6" y="6" width="748" height="288" rx="6.5" fill="none" stroke="#3B332C" stroke-opacity="0.07" stroke-width="0.75" />
 
   
-        <circle cx="176" cy="92" r="2.6" fill="#D68F87" />
-        <text x="190" y="96" font-family='"JetBrains Mono", "SF Mono", "Cascadia Code", Consolas, ui-monospace, monospace' font-size="12" letter-spacing="1" fill="#8A8274">STARS</text>
-        <text x="450" y="96" font-family='"JetBrains Mono", "SF Mono", "Cascadia Code", Consolas, ui-monospace, monospace' font-size="17" font-weight="600" fill="#3B332C" text-anchor="end">322</text>
-      
-        <circle cx="176" cy="126" r="2.6" fill="#5C7C97" />
-        <text x="190" y="130" font-family='"JetBrains Mono", "SF Mono", "Cascadia Code", Consolas, ui-monospace, monospace' font-size="12" letter-spacing="1" fill="#8A8274">COMMITS '26</text>
-        <text x="450" y="130" font-family='"JetBrains Mono", "SF Mono", "Cascadia Code", Consolas, ui-monospace, monospace' font-size="17" font-weight="600" fill="#3B332C" text-anchor="end">450</text>
-      
-        <circle cx="176" cy="160" r="2.6" fill="#8B9A81" />
-        <text x="190" y="164" font-family='"JetBrains Mono", "SF Mono", "Cascadia Code", Consolas, ui-monospace, monospace' font-size="12" letter-spacing="1" fill="#8A8274">PULL REQS</text>
-        <text x="450" y="164" font-family='"JetBrains Mono", "SF Mono", "Cascadia Code", Consolas, ui-monospace, monospace' font-size="17" font-weight="600" fill="#3B332C" text-anchor="end">221</text>
-      
-        <circle cx="176" cy="194" r="2.6" fill="#D68F87" />
-        <text x="190" y="198" font-family='"JetBrains Mono", "SF Mono", "Cascadia Code", Consolas, ui-monospace, monospace' font-size="12" letter-spacing="1" fill="#8A8274">ISSUES</text>
-        <text x="450" y="198" font-family='"JetBrains Mono", "SF Mono", "Cascadia Code", Consolas, ui-monospace, monospace' font-size="17" font-weight="600" fill="#3B332C" text-anchor="end">11</text>
-      
-        <circle cx="176" cy="228" r="2.6" fill="#5C7C97" />
-        <text x="190" y="232" font-family='"JetBrains Mono", "SF Mono", "Cascadia Code", Consolas, ui-monospace, monospace' font-size="12" letter-spacing="1" fill="#8A8274">REPOS</text>
-        <text x="450" y="232" font-family='"JetBrains Mono", "SF Mono", "Cascadia Code", Consolas, ui-monospace, monospace' font-size="17" font-weight="600" fill="#3B332C" text-anchor="end">63</text>
-      
-  
-    <circle cx="590" cy="160" r="44" fill="none" stroke="#3B332C" stroke-opacity="0.12" stroke-width="7" />
-    <circle cx="590" cy="160" r="44" fill="none" stroke="#5C7C97" stroke-width="7" stroke-linecap="round"
-      stroke-dasharray="225.94609198969516 50.5140615262066" transform="rotate(-90 590 160)" />
-    <text x="590" y="168" font-family='"Helvetica Neue", Helvetica, Arial, "Segoe UI", sans-serif' font-size="24" font-weight="700" fill="#3B332C" text-anchor="middle">A</text>
+  <g clip-path="url(#vignetteClip)">
+    <rect x="22" y="22" width="144" height="256" fill="#E6DEC8" fill-opacity="0.45" />
+    <circle cx="122" cy="148" r="24" fill="#D68F87" fill-opacity="0.78" />
+    <circle cx="122" cy="148" r="30" fill="none" stroke="#D68F87" stroke-opacity="0.28" stroke-width="1" />
+
+    <path d="M 18,68 Q 52,60 76,82" fill="none" stroke="#3B332C" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M 42,64 Q 54,48 68,50" fill="none" stroke="#3B332C" stroke-width="1.5" stroke-linecap="round" />
+    <g stroke="#8B9A81" stroke-width="1.6" stroke-linecap="round">
+      <line x1="68" y1="50" x2="60" y2="39" /><line x1="68" y1="50" x2="68" y2="37" />
+      <line x1="68" y1="50" x2="76" y2="40" /><line x1="68" y1="50" x2="81" y2="46" />
+      <line x1="76" y1="82" x2="68" y2="71" /><line x1="76" y1="82" x2="77" y2="69" />
+      <line x1="76" y1="82" x2="86" y2="73" /><line x1="76" y1="82" x2="90" y2="80" />
+      <line x1="40" y1="65" x2="32" y2="55" /><line x1="40" y1="65" x2="41" y2="52" />
+      <line x1="40" y1="65" x2="49" y2="56" />
+    </g>
+
+    <path d="M 168,104 Q 134,108 112,92" fill="none" stroke="#3B332C" stroke-width="1.4" stroke-linecap="round" />
+    <g>
+    <circle cx="116.00" cy="89.54" r="3.22" fill="#D68F87" opacity="0.92" /><circle cx="120.25" cy="92.62" r="3.22" fill="#D68F87" opacity="0.92" /><circle cx="118.62" cy="97.61" r="3.22" fill="#D68F87" opacity="0.92" /><circle cx="113.38" cy="97.61" r="3.22" fill="#D68F87" opacity="0.92" /><circle cx="111.75" cy="92.62" r="3.22" fill="#D68F87" opacity="0.92" />
+    <circle cx="116" cy="94" r="1.74" fill="#3B332C" />
+    <circle cx="116" cy="94" r="0.74" fill="#F1EBE0" />
+  </g>
+    <g>
+    <circle cx="138.00" cy="102.54" r="2.50" fill="#D68F87" opacity="0.92" /><circle cx="141.29" cy="104.93" r="2.50" fill="#D68F87" opacity="0.92" /><circle cx="140.03" cy="108.80" r="2.50" fill="#D68F87" opacity="0.92" /><circle cx="135.97" cy="108.80" r="2.50" fill="#D68F87" opacity="0.92" /><circle cx="134.71" cy="104.93" r="2.50" fill="#D68F87" opacity="0.92" />
+    <circle cx="138" cy="106" r="1.34" fill="#3B332C" />
+    <circle cx="138" cy="106" r="0.58" fill="#F1EBE0" />
+  </g>
+    <g>
+    <circle cx="150.00" cy="89.26" r="1.98" fill="#D68F87" opacity="0.92" /><circle cx="152.60" cy="91.15" r="1.98" fill="#D68F87" opacity="0.92" /><circle cx="151.61" cy="94.21" r="1.98" fill="#D68F87" opacity="0.92" /><circle cx="148.39" cy="94.21" r="1.98" fill="#D68F87" opacity="0.92" /><circle cx="147.40" cy="91.15" r="1.98" fill="#D68F87" opacity="0.92" />
+    <circle cx="150" cy="92" r="1.06" fill="#3B332C" />
+    <circle cx="150" cy="92" r="0.46" fill="#F1EBE0" />
+  </g>
+
+    <path d="M 20,236 Q 66,216 84,162 L 104,162 Q 122,216 168,236 Z" fill="#3B332C" />
+    <path d="M 73,182 Q 80,170 84,162 L 104,162 Q 108,170 115,182 L 107,177 L 100,185 L 94,176 L 87,185 L 80,177 Z" fill="#F1EBE0" />
+
+    <rect x="30" y="198" width="54" height="6" rx="3" fill="#F1EBE0" fill-opacity="0.88" />
+    <rect x="96" y="209" width="60" height="6.5" rx="3.25" fill="#F1EBE0" fill-opacity="0.88" />
+
+    <rect x="22" y="232" width="144" height="46" fill="url(#waveStrip)" />
+    <line x1="22" y1="232" x2="166" y2="232" stroke="#5C7C97" stroke-opacity="0.35" stroke-width="1" />
+  </g>
+  <rect x="22" y="22" width="144" height="256" rx="4" fill="none" stroke="#3B332C" stroke-opacity="0.28" stroke-width="1" />
+  <rect x="25" y="25" width="138" height="250" rx="2" fill="none" stroke="#3B332C" stroke-opacity="0.12" stroke-width="0.75" />
   
 
-  <text x="176" y="276" font-family='"Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", "Iowan Old Style", serif' font-style="italic" font-size="10.5" fill="#8A8274">numbers? meh.</text>
-  <text x="690" y="276" font-family='"JetBrains Mono", "SF Mono", "Cascadia Code", Consolas, ui-monospace, monospace' font-size="10" fill="#8A8274" text-anchor="end">github.com/fal3n-4ngel</text>
+  <text x="196" y="46" font-family='"Helvetica Neue", Helvetica, Arial, "Segoe UI", sans-serif' font-size="18" font-weight="700" letter-spacing="0.4" fill="#3B332C">GitHub Stats</text>
+
+  <line x1="196" y1="62" x2="730" y2="62" stroke="#3B332C" stroke-opacity="0.16" stroke-width="1" />
+
   
-    <rect x="707.46" y="264.7" width="4" height="18.6" fill="#3B332C" />
-    <rect x="724.54" y="264.7" width="4" height="18.6" fill="#3B332C" />
-    <rect x="701.46" y="262.7" width="33.08" height="4.5" fill="#3B332C" />
-    <rect x="709.46" y="272.7" width="17.08" height="3.5" fill="#3B332C" />
+        <circle cx="199" cy="96" r="2.8" fill="#D68F87" />
+        <text x="211" y="100" font-family='"JetBrains Mono", "SF Mono", "Cascadia Code", Consolas, ui-monospace, monospace' font-size="11.5" letter-spacing="1.1" fill="#8A8274">STARS</text>
+        <line x1="310" y1="96.5" x2="440" y2="96.5" stroke="#3B332C" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="1.5 4.5" />
+        <text x="486" y="100" font-family='"JetBrains Mono", "SF Mono", "Cascadia Code", Consolas, ui-monospace, monospace' font-size="16.5" font-weight="600" fill="#3B332C" text-anchor="end">322</text>
+      
+        <circle cx="199" cy="129" r="2.8" fill="#5C7C97" />
+        <text x="211" y="133" font-family='"JetBrains Mono", "SF Mono", "Cascadia Code", Consolas, ui-monospace, monospace' font-size="11.5" letter-spacing="1.1" fill="#8A8274">COMMITS '26</text>
+        <line x1="310" y1="129.5" x2="440" y2="129.5" stroke="#3B332C" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="1.5 4.5" />
+        <text x="486" y="133" font-family='"JetBrains Mono", "SF Mono", "Cascadia Code", Consolas, ui-monospace, monospace' font-size="16.5" font-weight="600" fill="#3B332C" text-anchor="end">452</text>
+      
+        <circle cx="199" cy="162" r="2.8" fill="#8B9A81" />
+        <text x="211" y="166" font-family='"JetBrains Mono", "SF Mono", "Cascadia Code", Consolas, ui-monospace, monospace' font-size="11.5" letter-spacing="1.1" fill="#8A8274">PULL REQS</text>
+        <line x1="310" y1="162.5" x2="440" y2="162.5" stroke="#3B332C" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="1.5 4.5" />
+        <text x="486" y="166" font-family='"JetBrains Mono", "SF Mono", "Cascadia Code", Consolas, ui-monospace, monospace' font-size="16.5" font-weight="600" fill="#3B332C" text-anchor="end">222</text>
+      
+        <circle cx="199" cy="195" r="2.8" fill="#D68F87" />
+        <text x="211" y="199" font-family='"JetBrains Mono", "SF Mono", "Cascadia Code", Consolas, ui-monospace, monospace' font-size="11.5" letter-spacing="1.1" fill="#8A8274">ISSUES</text>
+        <line x1="310" y1="195.5" x2="440" y2="195.5" stroke="#3B332C" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="1.5 4.5" />
+        <text x="486" y="199" font-family='"JetBrains Mono", "SF Mono", "Cascadia Code", Consolas, ui-monospace, monospace' font-size="16.5" font-weight="600" fill="#3B332C" text-anchor="end">11</text>
+      
+        <circle cx="199" cy="228" r="2.8" fill="#5C7C97" />
+        <text x="211" y="232" font-family='"JetBrains Mono", "SF Mono", "Cascadia Code", Consolas, ui-monospace, monospace' font-size="11.5" letter-spacing="1.1" fill="#8A8274">REPOS</text>
+        <line x1="310" y1="228.5" x2="440" y2="228.5" stroke="#3B332C" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="1.5 4.5" />
+        <text x="486" y="232" font-family='"JetBrains Mono", "SF Mono", "Cascadia Code", Consolas, ui-monospace, monospace' font-size="16.5" font-weight="600" fill="#3B332C" text-anchor="end">63</text>
+      
   
+    <line x1="680.0" y1="162.0" x2="683.0" y2="162.0" stroke="#3B332C" stroke-opacity="0.2" stroke-width="1" /><line x1="672.8" y1="189.0" x2="675.4" y2="190.5" stroke="#3B332C" stroke-opacity="0.2" stroke-width="1" /><line x1="653.0" y1="208.8" x2="654.5" y2="211.4" stroke="#3B332C" stroke-opacity="0.2" stroke-width="1" /><line x1="626.0" y1="216.0" x2="626.0" y2="219.0" stroke="#3B332C" stroke-opacity="0.2" stroke-width="1" /><line x1="599.0" y1="208.8" x2="597.5" y2="211.4" stroke="#3B332C" stroke-opacity="0.2" stroke-width="1" /><line x1="579.2" y1="189.0" x2="576.6" y2="190.5" stroke="#3B332C" stroke-opacity="0.2" stroke-width="1" /><line x1="572.0" y1="162.0" x2="569.0" y2="162.0" stroke="#3B332C" stroke-opacity="0.2" stroke-width="1" /><line x1="579.2" y1="135.0" x2="576.6" y2="133.5" stroke="#3B332C" stroke-opacity="0.2" stroke-width="1" /><line x1="599.0" y1="115.2" x2="597.5" y2="112.6" stroke="#3B332C" stroke-opacity="0.2" stroke-width="1" /><line x1="626.0" y1="108.0" x2="626.0" y2="105.0" stroke="#3B332C" stroke-opacity="0.2" stroke-width="1" /><line x1="653.0" y1="115.2" x2="654.5" y2="112.6" stroke="#3B332C" stroke-opacity="0.2" stroke-width="1" /><line x1="672.8" y1="135.0" x2="675.4" y2="133.5" stroke="#3B332C" stroke-opacity="0.2" stroke-width="1" />
+    <circle cx="626" cy="162" r="46" fill="#E6DEC8" fill-opacity="0.35" stroke="#3B332C" stroke-opacity="0.12" stroke-width="7" />
+    <circle cx="626" cy="162" r="46" fill="none" stroke="#5C7C97" stroke-width="7" stroke-linecap="round"
+      stroke-dasharray="193.05 95.98" transform="rotate(-90 626 162)" />
+    <text x="626" y="168" font-family='"Helvetica Neue", Helvetica, Arial, "Segoe UI", sans-serif' font-size="26" font-weight="700" fill="#3B332C" text-anchor="middle">A-</text>
+    <text x="626" y="184" font-family='"JetBrains Mono", "SF Mono", "Cascadia Code", Consolas, ui-monospace, monospace' font-size="8.5" letter-spacing="1.5" fill="#8A8274" text-anchor="middle">RANK</text>
+  
+
+  <line x1="196" y1="256" x2="730" y2="256" stroke="#3B332C" stroke-opacity="0.1" stroke-width="1" />
+  <text x="196" y="277" font-family='"Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", "Iowan Old Style", Georgia, serif' font-style="italic" font-size="10.5" fill="#8A8274">numbers? meh.</text>
+  <text x="696" y="277" font-family='"JetBrains Mono", "SF Mono", "Cascadia Code", Consolas, ui-monospace, monospace' font-size="10" fill="#8A8274" text-anchor="end">github.com/fal3n-4ngel</text>
+  <g transform="translate(720, 274)">
+    <path d="M -14,-9 Q 0,-6.5 14,-9 L 12.5,-6 Q 0,-4 -12.5,-6 Z" fill="#3B332C" />
+    <rect x="-11" y="-2" width="22" height="2.2" rx="0.6" fill="#3B332C" />
+    <rect x="-1.2" y="-5.5" width="2.4" height="3.8" fill="#3B332C" />
+    <rect x="-7.5" y="-5.5" width="2.4" height="15" fill="#3B332C" />
+    <rect x="5.1" y="-5.5" width="2.4" height="15" fill="#3B332C" />
+    <rect x="-8.5" y="8" width="4.4" height="2" rx="0.5" fill="#3B332C" />
+    <rect x="4.1" y="8" width="4.4" height="2" rx="0.5" fill="#3B332C" />
+  </g>
 </svg>
