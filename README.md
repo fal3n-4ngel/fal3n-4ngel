@@ -16,9 +16,8 @@
 <summary>🌱 Worklog</summary>
 <br />
 
-- [fal3n-4ngel/Continuum-Home](https://github.com/fal3n-4ngel/Continuum-Home) — Unified self-hostable dashboard for expenses, portfolios, media watchlists & books with native Custom GPT / OpenAPI 3.1 support. _(8 days ago)_
-- [fal3n-4ngel/fal3n-4ngel](https://github.com/fal3n-4ngel/fal3n-4ngel) — : > _(15 days ago)_
-- [fal3n-4ngel/Monolith](https://github.com/fal3n-4ngel/Monolith) — Central domain-event ingest for Continuum Home and other personal applications. Java 21 / Spring Boot 3, backed by BigQuery, deployed to Cloud Run behind monolith-postbacks.adithyakrishnan.com. _(24 days ago)_
+- [fal3n-4ngel/Continuum-Home](https://github.com/fal3n-4ngel/Continuum-Home) — Unified self-hostable dashboard for expenses, portfolios, media watchlists & books with native Custom GPT / OpenAPI 3.1 support. _(9 days ago)_
+- [fal3n-4ngel/fal3n-4ngel](https://github.com/fal3n-4ngel/fal3n-4ngel) — : > _(16 days ago)_
 
 </details>
 
@@ -26,10 +25,10 @@
 <summary>🔥 Picks</summary>
 <br />
 
+- [Fer-Win/forge](https://github.com/Fer-Win/forge) _(2 months ago)_
 - [digitallyinduced/ihp](https://github.com/digitallyinduced/ihp) — 🔥 The fastest way to build type safe web apps. IHP is a new batteries-included web framework optimized for longterm productivity and programmer happiness _(9 years ago)_
 - [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) — God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai _(6 months ago)_
 - [aks-hayy/WatchTower](https://github.com/aks-hayy/WatchTower) _(7 months ago)_
-- [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) — Find, verify, and analyze leaked credentials _(10 years ago)_
 
 </details>
 
