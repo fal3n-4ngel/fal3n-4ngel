@@ -31,10 +31,10 @@ export default function BookMeetingPage() {
     window.scrollTo({ top: 0, left: 0, behavior: "instant" as ScrollBehavior });
     const lenis = (
       window as unknown as {
-        lenis?: { scrollTo: (target: number, opts?: { immediate?: boolean }) => void };
+        lenis?: { scrollTo?: (target: number, opts?: { immediate?: boolean }) => void };
       }
     ).lenis;
-    if (lenis) {
+    if (typeof lenis?.scrollTo === "function") {
       lenis.scrollTo(0, { immediate: true });
     }
   }, []);

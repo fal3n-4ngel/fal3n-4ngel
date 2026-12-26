@@ -14,6 +14,7 @@ interface LenisProviderProps {
 
 export default function LenisProvider({ children }: LenisProviderProps) {
   const lenisRef = useRef<LenisRef>(null);
+  const lenis = useLenis();
   const pathname = usePathname();
   const isFirstMount = useRef(true);
 
@@ -34,16 +35,15 @@ export default function LenisProvider({ children }: LenisProviderProps) {
   }, []);
 
   useEffect(() => {
-    const lenisInstance = lenisRef.current?.lenis;
-    if (lenisInstance && typeof window !== "undefined") {
-      (window as unknown as { lenis?: Lenis }).lenis = lenisInstance;
+    if (lenis && typeof window !== "undefined") {
+      (window as unknown as { lenis?: Lenis }).lenis = lenis;
     }
     return () => {
       if (typeof window !== "undefined") {
         delete (window as unknown as { lenis?: Lenis }).lenis;
       }
     };
-  }, []);
+  }, [lenis]);
 
   useEffect(() => {
     if (typeof window === "undefined") return;
