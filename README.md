@@ -16,7 +16,7 @@
 <summary>🌱 Worklog</summary>
 <br />
 
-- [fal3n-4ngel/Continuum-Home](https://github.com/fal3n-4ngel/Continuum-Home) — Unified self-hostable dashboard for expenses, portfolios, media watchlists & books with native OpenAPI 3.1 / MCP support. _(today)_
+- [fal3n-4ngel/Continuum-Home](https://github.com/fal3n-4ngel/Continuum-Home) — Unified self-hostable dashboard for expenses, portfolios, media watchlists & books with native OpenAPI 3.1 / MCP support. _(yesterday)_
 
 </details>
 
