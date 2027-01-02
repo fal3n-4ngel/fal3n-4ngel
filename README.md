@@ -16,9 +16,10 @@
 <summary>🌱 Worklog</summary>
 <br />
 
-- [fal3n-4ngel/Monolith](https://github.com/fal3n-4ngel/Monolith) — Central domain-event ingest for Continuum Home and other personal applications. Java 21 / Spring Boot 3, backed by BigQuery, deployed to Cloud Run behind monolith-postbacks.adithyakrishnan.com. _(today)_
-- [fal3n-4ngel/Monolith-Dashboard](https://github.com/fal3n-4ngel/Monolith-Dashboard) — Central domain-event ingest for Continuum Home and other personal applications. Java 21 / Spring Boot 3, backed by BigQuery. _(today)_
-- [fal3n-4ngel/Continuum-Home](https://github.com/fal3n-4ngel/Continuum-Home) — Unified self-hostable dashboard for expenses, portfolios, media watchlists & books with native OpenAPI 3.1 / MCP support. _(today)_
+- [fal3n-4ngel/Relay](https://github.com/fal3n-4ngel/Relay) — Lightweight, self-hostable notification and email relay powered by Hono, Resend, and GitHub Actions. _(yesterday)_
+- [fal3n-4ngel/Monolith-Dashboard](https://github.com/fal3n-4ngel/Monolith-Dashboard) — Central domain-event ingest for Continuum Home and other personal applications. Java 21 / Spring Boot 3, backed by BigQuery. _(2 days ago)_
+- [fal3n-4ngel/Continuum-Home](https://github.com/fal3n-4ngel/Continuum-Home) — Unified self-hostable dashboard for expenses, portfolios, media watchlists & books with native OpenAPI 3.1 / MCP support. _(2 days ago)_
+- [fal3n-4ngel/Monolith](https://github.com/fal3n-4ngel/Monolith) — Central domain-event ingest for Continuum Home and other personal applications. Java 21 / Spring Boot 3, backed by BigQuery, deployed to Cloud Run behind monolith-postbacks.adithyakrishnan.com. _(2 days ago)_
 
 </details>
 
